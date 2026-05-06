@@ -1,6 +1,6 @@
 Hi 👋
  
-## I'm Saheed Ridwan Temitope - [@PiousDev](https://saheedridwan.netlify.app)
+## I'm Saheed Ridwan Temitope - [@Temitope](https://saheedridwan.netlify.app)
  
 ## I'm a Software Security Engineer & a Trainner!!
  
